@@ -1,0 +1,13 @@
+name: Evan's Varda library
+short-description: Evan's favourite Varda shaders for patterns and procedural generation.
+long-description: |
+  Some of the shaders had to undergo some conversion to get the bindings to go from ShaderToy/ISF shader editor to the correct rust bindings for Varda.
+  No edits have been made to comments or the actual logic of each shader.
+license: Apache-2.0
+author: Evan Hughes
+archive: false
+categories: [Patterns, Simulation]
+vardaVersion: 0.11.0
+repo: https://github.com/realevanhughes/evan-varda-library
+change-date: 2026-12-12
+shader-count: 28
