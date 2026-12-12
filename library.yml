@@ -8,6 +8,6 @@ author: Evan Hughes
 archive: false
 categories: [Patterns, Simulation]
 vardaVersion: 0.11.0
-repo: https://github.com/realevanhughes/evan-varda-library
+repo: https://github.com/realevanhughes/evan-varda-library.git
 change-date: 2026-12-12
 shader-count: 28
